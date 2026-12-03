@@ -35,8 +35,8 @@ maszyny wirtualne, kontenery lub różne narzędzia.
 Summary:	Header files for SLIRP library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki SLIRP
 Group:		Development/Libraries
-Requires:	%{name} = %{version}-%{release}
-Requires:	glib2-devel >= 2.0
+Requires:	%{name}%{?_isa} = %{version}-%{release}
+Requires:	glib2-devel%{?_isa} >= 2.0
 Conflicts:	spice-slirp-devel
 
 %description devel
@@ -49,7 +49,7 @@ Pliki nagłówkowe biblioteki SLIRP.
 Summary:	Static SLIRP library
 Summary(pl.UTF-8):	Statyczna biblioteka SLIRP
 Group:		Development/Libraries
-Requires:	%{name}-devel = %{version}-%{release}
+Requires:	%{name}-devel%{?_isa} = %{version}-%{release}
 Conflicts:	spice-slirp-static
 
 %description static
@@ -81,12 +81,12 @@ rm -rf $RPM_BUILD_ROOT
 %files
 %defattr(644,root,root,755)
 %doc CHANGELOG.md COPYRIGHT README.md
-%attr(755,root,root) %{_libdir}/libslirp.so.*.*.*
-%attr(755,root,root) %ghost %{_libdir}/libslirp.so.0
+%{_libdir}/libslirp.so.*.*.*
+%ghost %{_libdir}/libslirp.so.0
 
 %files devel
 %defattr(644,root,root,755)
-%attr(755,root,root) %{_libdir}/libslirp.so
+%{_libdir}/libslirp.so
 %{_includedir}/slirp
 %{_pkgconfigdir}/slirp.pc
 
