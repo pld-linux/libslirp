@@ -5,13 +5,13 @@
 Summary:	TCP/IP emulator used by virtual machine hypervisors to provide virtual networking services
 Summary(pl.UTF-8):	Emulator TCP/IP używany przez hipernadzorców maszyn wirtualnych do udostępniania wirtualnych usług sieciowych
 Name:		libslirp
-Version:	4.9.7
+Version:	4.9.8
 Release:	1
 License:	BSD
 Group:		Libraries
 #Source0Download: https://gitlab.freedesktop.org/slirp/libslirp/-/releases (JS required)
-Source0:	https://gitlab.freedesktop.org/-/project/2767/uploads/128da958c5bca62a4b7eae695abff645/%{name}-%{version}.tar.xz
-# Source0-md5:	fbce11620af753ac9efd13842cde7321
+Source0:	https://gitlab.freedesktop.org/-/project/2767/uploads/7b52eb027d0d9f289ecc6ec633382a50/%{name}-%{version}.tar.xz
+# Source0-md5:	5b6a542b34715eaa7ef6b253a35c9c55
 URL:		https://gitlab.freedesktop.org/slirp/libslirp
 BuildRequires:	glib2-devel >= 2.0
 BuildRequires:	meson >= 0.60
